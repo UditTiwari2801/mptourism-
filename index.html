@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- FAVICON PNG LINK  -->
+    <link rel="icon" type="img/png" href="logo-removebg-preview.png">
+
+
+    <!-- Swiper CSS CDN  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.0.3/swiper-bundle.css">
+
+    <!-- BOOTSTRAP CDN (5.3.0) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css ">
+
+    <!-- FONT AWESOME CDN (6.4.0) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <!-- OWN CSS FILES  -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="indexResp.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="100">
+
+
+    <!-- Navabr section  -->
+    <header class="header_wrapper">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="logo-removebg-preview.png" class="img-fluid" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered navbar-toggler"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav menu-navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="places.html">Places</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallary.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="hotel.html">Hotel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </li>
+                        <li class="nav-item mt-3 mt-lg-0">
+                            <a class="main-btn" href="#" data-bs-toggle="modal" data-bs-target="#bookingModal">Book
+                                Now</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="bookingModalLabel">Book Your Trip</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Destination</label>
+                                <select class="form-select" required>
+                                    <option value="">Select Destination</option>
+                                    <option>Khajuraho</option>
+                                    <option>Bhedaghat</option>
+                                    <option>Sanchi</option>
+                                    <option>Kanha</option>
+                                    <option>Ujjain</option>
+                                    <option>Pachmarhi</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Travel Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">No. of People</label>
+                                <input type="number" class="form-control" min="1" value="1" required>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="submit" class="btn btn-primary">Submit Booking</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Banner Section  -->
+    <section id="home" class="banner_wrapper p-0">
+        <div id="carouselExampleFade" class="carousel slide carousel-fade position-relative" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./img10/slider1.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img10/slider2.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img10/slider3.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img10/slider4.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img10/slider8.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img10/slider3.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img10/slider5.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img10/slider6.jpg" class="d-block w-100" alt="...">
+                </div>
+
+            </div>
+            <div class="mp-tourism-logo">
+                <a href="/" target="_blank">
+                    <img src="./img10/tourism-logo.svg" class="img-responsive img-fluid">
+                </a>
+            </div>
+
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+
+        <div class="container booking-area ">
+            <div class="row">
+                <div class="col-lg mb-3 mb-lg-0">
+                    <input type="date" class="form-control" placeholder="Date">
+                </div>
+                <div class="col-lg mb-3 mb-lg-0">
+                    <input type="date" class="form-control" placeholder="Date">
+                </div>
+                <div class="col-lg mb-3 mb-lg-0">
+                    <select class="form-select">
+                        <option selected>Adults</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+                <div class="col-lg mb-3 mb-lg-0">
+                    <select class="form-select">
+                        <option selected>Children</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+                <div class="col-lg mb-2 mb-lg-0">
+                    <button type="submit" class="main-btn rounded-2 px-lg-3">Check Available</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section  -->
+
+
+    <section class="about ">
+        <div class="container" id="skiptomaincontent">
+
+            <div class="testiTitle ">
+                <h3 class="text-center mt-4 section-title ">What's Say Chief Minister</h3>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <!--Contant page-->
+
+
+                    <div class="theme-box h100 text-center">
+                        <div>
+
+                            <h2 id="ctl00_ContentPlaceHolder1_PageHeading">Vision</h2>
+                            <p id="ctl00_ContentPlaceHolder1_PageContent"></p>
+                            <p style="text-align:center" class="pCM">&nbsp;To promote balanced and sustainable tourism
+                                which enables socio-economic development and establishes Madhya Pradesh as a destination
+                                that provides a complete tourism experience.</p>
+                            <p></p>
+
+
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+                <div class="col-md-6">
+                    <div class="theme-box h100 text-center">
+                        <div>
+                            <div class="testimonial-slider ">
+                                <div class="">
+                                    <div class="">
+                                        <div class="">
+                                            <div id="ctl00_ChifMinisterMessage" class="test-box ">
+
+                                                <img src="./img10/cm.jpg" class="img-fluid"><span class="name">Dr.
+                                                    Mohan Yadav</span>
+                                                <p class="position">Honorable Chief Minister</p><a href="/"
+                                                    target="_blank" title="Message" class="more"
+                                                    tabindex="0">Message</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section id="aboutus" class="about_wrapper ">
+
+        <div class="container">
+            <div class="cm-header-label-con title-decorator-border">
+                <h3 class="text-center text-black "> <span>Explore </span> Madhya Pradesh </h3>
+            </div>
+            <div class="row flex-lg-row flex-column-reverse">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <h3> Welcome to <span>Gwalior <br class="d-none d-lg-block">
+                            The City</span> of Music </h3>
+                    <p>Gwalior, known as the "City of Temples," offers a rich blend of history, culture, and
+                        architecture, with must-see attractions like the iconic Gwalior Fort, the
+                    </p>
+                    <p>Perched majestically on a hilltop, this 8th-century fort is a true gem, offering panoramic views
+                        of the city and surrounding landscape. </p>
+                    <a href="hotel.html#gwalior" class="main-btn mt-4 mb-5">Explore</a>
+                </div>
+                <div class="col-lg-5 mb-4 mb-lg-0 ps-lg-4 text-center">
+                    <img src="img10/Gwalior-Fort.jpg" alt="" class="img-fluid">
+                </div>
+
+
+                <div class="col-lg-7 text-center text-lg-start mt-5 mb-5">
+                    <h3> Explore <span>Khajuraho <br class="d-none d-lg-block">
+                            The Heaven</span> of your weekend</h3>
+
+                    <p class="">Khajuraho, a UNESCO World Heritage Site in Madhya Pradesh, is renowned for its stunning
+                        Hindu and Jain temple
+                    </p>
+                    <p>particularly the Western Group of Temples, famous for their intricate carvings and Nagara-style
+                        architecture, including the Kandariya Mahadeva Temple and Lakshmana Temple.</p>
+                    <a href="hotel.html#khajuraho" class="main-btn mt-4">Explore</a>
+                </div>
+
+                <div class="col-lg-5 mb-4 mb-lg-0 ps-lg-4 text-center mt-5 mb-5">
+                    <img src="img10/khajuraho.jpg" alt="" class="img-fluid">
+                </div>
+
+                <div class="col-lg-7 text-center text-lg-start mt-5">
+                    <h3> Welcome to Ujjain <span> The city of Lord Shiva <br class="d-none d-lg-block">
+                        </span> </h3>
+                    <p>Ujjain, a city in Madhya Pradesh, is renowned for its rich history and spiritual significance
+                    </p>
+                    <p>with key tourist attractions including the Shree Mahakaleshwar Temple, Kal Bhairav Temple, and
+                        the Jantar Mantar. </p>
+                    <a href="hotel.html#ujjain" class="main-btn mt-4 mb-5">Explore</a>
+                </div>
+                <div class="col-lg-5 mb-4 mb-lg-0 ps-lg-4 text-center mt-5">
+                    <img src="img10/ujjain.jpg" alt="" class="img-fluid">
+                </div>
+
+
+
+
+            </div>
+    </section>
+
+
+
+    <!-- Rooms Section  -->
+    <!-- 
+    <section id="rooms" class="room_wrapper">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-12 text-center section-title mb-5">
+                    <h3>Explore More Places Of Madhya Pradesh </h3>
+
+                </div>
+            </div>
+            <div class="row m-0">
+                <div class="col-md-4 mb-4 mb-lg-0">
+                    <div class="room-items">
+                        <img src="img10/room/room1.webp" alt="" class="img-fluid">
+                        <div class="room-item-wrap">
+                            <div class="room-content">
+                                <h5 class="text-white text-decoration-underline mb-lg-5">Royal Suit</h5>
+                                <p class="text-white">Lorem ipsum dolor sit amet consectetur.
+                                    Lorem ipsum dolor sit amet consectetur.
+
+                                    Lorem ipsum dolor sit amet consectetur.
+                                </p>
+                                <p class="text-white mt-lg-4 fw-bold">$220 / Night</p>
+                                <a href="" class="main-btn border-white text-white mt-lg-5">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-lg-0">
+                    <div class="room-items">
+                        <img src="img10/room/room2.webp" alt="" class="img-fluid">
+                        <div class="room-item-wrap">
+                            <div class="room-content">
+                                <h5 class="text-white text-decoration-underline mb-lg-5">Royal Suit</h5>
+                                <p class="text-white">Lorem ipsum dolor sit amet consectetur.
+                                    Lorem ipsum dolor sit amet consectetur.
+
+                                    Lorem ipsum dolor sit amet consectetur.
+                                </p>
+                                <p class="text-white mt-lg-4 fw-bold">$220 / Night</p>
+                                <a href="" class="main-btn border-white text-white mt-lg-5">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-lg-0">
+                    <div class="room-items">
+                        <img src="img10/room/room3.webp" alt="" class="img-fluid">
+                        <div class="room-item-wrap">
+                            <div class="room-content">
+                                <h5 class="text-white text-decoration-underline mb-lg-5">Royal Suit</h5>
+                                <p class="text-white">Lorem ipsum dolor sit amet consectetur.
+                                    Lorem ipsum dolor sit amet consectetur.
+
+                                    Lorem ipsum dolor sit amet consectetur.
+                                </p>
+                                <p class="text-white mt-lg-4 fw-bold">$220 / Night</p>
+                                <a href="" class="main-btn border-white text-white mt-lg-5">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section id="blog" class="newPlaces wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center mb-5">
+                    <h3 class="text-black section-title">Explore More Places</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="./img10/pachmarhi3.jpg" alt="">
+                        <div class="places-content">
+                            <h5 class="text-white mb-4">PACHMARHI</h5>
+                            <b> Best Time : </b> <span class="mb-1">Throught the Year </span>
+                            <p class=""> <b> Known For : </b>
+                                <a href="">Bee Falls</a>
+
+
+
+
+                                <span class="divider"></span>
+
+
+
+
+
+
+                                <a href="">Jatashankar Caves</a>
+
+
+
+                                <span class="divider"></span>
+
+
+
+
+
+
+                                <a href="">Pandavas Caves</a>
+
+
+
+                            </p>
+                            <p class=" text-white pachmarhiP">Pachmarhi is the only hill station and is the highest
+                                point in Madhya Pradesh. Pachmarhi is also often known as "Satpura ki Rani" or the
+                                "Queen of the Satpura Range</p>
+                            <span> <a href="" class="main-btn mt-2">Read More</a></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="./img10/Norchha3.jpg" alt="">
+                        <div class="places-content">
+                            <h5 class="text-white mb-4">ORCHHA</h5>
+                            <b> Best Time : </b> <span class="mb-1">July to March </span>
+                            <p class=""> <b> Known For : </b>
+                                <a href="">RamRaja Temple</a>
+
+
+
+
+                                <span class="divider"></span>
+
+
+
+
+
+
+                                <a href="">Orchha Fort</a>
+
+
+
+                                <span class="divider"></span>
+
+                                <a href="">Jehagir Mahal </a>
+
+
+
+                            </p>
+                            <p class=" text-white pachmarhiP">Orchha is a historical town located on the banks of river
+                                Betwa in Madhya Pradesh, known for its grand palaces, and intricately carved temples.
+                            </p>
+                            <span> <a href="" class="main-btn mt-2">Read More</a></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="./img10/SANCHI.jpg" alt="">
+                        <div class="places-content">
+                            <h5 class="text-white mb-4">SANCHI </h5>
+                            <b> Best Time : </b> <span class="mb-1">July to March </span>
+                            <p class=""> <b> Known For : </b>
+                                <a href="">Sanchi Stoop</a>
+
+
+
+
+                                <span class="divider"></span>
+
+
+
+
+
+
+                                <a href="">The Great Bowl</a>
+
+
+
+                                <span class="divider"></span>
+
+
+
+
+
+
+                                <a href="">Jehagir Mahal </a>
+
+
+
+                            </p>
+                            <p class=" text-white pachmarhiP">Located in Madhya Pradesh, the Buddhist monuments of
+                                Sanchi are one of the oldest stone structures in India. Designated a World Heritage site
+                                by UNESCO,</p>
+                            <span> <a href="" class="main-btn mt-2">Read More</a></span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Wild Life Explore -->
+    <section class="newPlaces wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center mb-5">
+                    <h3 class="text-black section-title">Explore Wild life</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="./img10/bandhavgarh.jpg" alt="">
+                        <div class="places-content">
+                            <h5 class="text-white mb-4">Bandhavgarh National Park</h5>
+                            <b> Best Time : </b> <span class="mb-1">October to June </span>
+
+                            <p class=" text-white pachmarhiP">PFormerly a hunting ground for the Maharajas of Rewa, the
+                                Bandhavgarh National Park is world-renowned as a tiger reserve.</p>
+                            <span> <a href="" class="main-btn mt-2">Read More</a></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="./img10/Kanha.jpg" alt="">
+                        <div class="places-content">
+                            <h5 class="text-white mb-4">Kanha National Park</h5>
+                            <b> Best Time : </b> <span class="mb-1">July to March </span>
+
+                            <p class=" text-white pachmarhiP">Kanha National Park is the largest among the national
+                                parks in Madhya Pradesh and central India and has been ranked as one of the best parks
+                                in Asia. </p>
+                            <span> <a href="" class="main-btn mt-2">Read More</a></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="./img10/shivpuri1.jpg" alt="">
+                        <div class="places-content">
+                            <h5 class="text-white mb-4">Madhav National Park</h5>
+                            <b> Best Time : </b> <span class="mb-1">October to March </span>
+
+                            <p class=" text-white pachmarhiP">Madhav National Park is one of the major national parks in
+                                Madhya Pradesh located in the Shivpuri district. It boasts of some of the most exquisite
+                                species. </p>
+                            <span> <a href="" class="main-btn mt-2">Read More</a></span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- WaterFalls -->
+
+    <section id="services" class="services_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center section-title mb-5">
+
+                    <h3>Top Waterfalls In Madhya Pradesh</h3>
+                </div>
+            </div>
+            <div class=" row align-items-center service-item-wrap ">
+                <div class="col-lg-7 p-lg-0">
+                    <div class="tab-content" id="myTabContent">
+                        <div class="tab-pane fade show active" id="bhedaghat" role="tabpanel">
+                            <img src="./img10/bhedagahtfall.jpg" alt="" class=" respImg img-fluid">
+                        </div>
+
+                        <div class="tab-pane fade" id="tincha" role="tabpanel">
+                            <img src="./img10/tinchafall.jpg" alt="" class=" respImg img-fluid">
+                        </div>
+
+                        <div class="tab-pane fade" id="mohadi" role="tabpanel">
+                            <img src="./img10/mohadi.jpeg" alt="" class=" respImg img-fluid">
+                        </div>
+
+                        <div class="tab-pane fade" id="patalpani" role="tabpanel">
+                            <img src="./img10/patalpani.jpg" alt="" class=" respImg img-fluid">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 position-relative">
+                    <div class="services-menu-area">
+                        <ul class="nav">
+                            <li>
+                                <a data-bs-toggle="tab" href="#bhedaghat" class="active">
+                                    <span class="tab-icon">
+                                        <img src="./img10/bhedagahtfall.jpg" alt="" class="img-fluid iconresp">
+                                    </span>
+                                    <h5>BHEDAGHAT</h5>
+                                    <p><span><b>Located: </b></span> Jabalpur</p>
+                                    <p>Bhedaghat is known for the Dhuandar Falls (Dhuan means smoke and Dhar means
+                                        flow), a huge cascade of water that falls from a height of 98 feet</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a data-bs-toggle="tab" href="#tincha">
+                                    <span class="tab-icon">
+                                        <img src="./img10/tinchafall.jpg" alt="" class="img-fluid iconresp">
+                                    </span>
+                                    <h5>TINCHA WATERFALL</h5>
+                                    <p><span><b>Located: </b></span> Indore</p>
+                                    <p>Located 25 kilometres from the bustling city of Indore, Tincha Falls are one of
+                                        the most popular waterfalls in the region</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a data-bs-toggle="tab" href="#mohadi">
+                                    <span class="tab-icon">
+                                        <img src="./img10/mohadi.jpeg" alt="" class="img-fluid iconresp">
+                                    </span>
+                                    <h5>Mohadi Waterfalls</h5>
+                                    <p><span><b>Located: </b></span> Indore</p>
+                                    <p>The breathtaking sight of water falling from a height is always thrilling, and
+                                        Mohadi Waterfalls are just the perfect spot </p>
+                                </a>
+                            </li>
+                            <li>
+                                <a data-bs-toggle="tab" href="#patalpani">
+                                    <span class="tab-icon">
+                                        <img src="./img10/patalpani.jpg" alt="" class="img-fluid iconresp">
+                                    </span>
+                                    <h5>Patalpani WaterFalls</h5>
+                                    <p><span><b>Located: </b></span> Indore</p>
+                                    <p>The Patalpani Waterfall is located in the Mhow Tehsil of Indore district and is a
+                                        popular picnic spot for the locals of the area. </p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="counter mt-5">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-md-3 col-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count1"></span>+
+                        </h1>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="col-md-3 col-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count2"></span>+
+                        </h1>
+                        <p>New people</p>
+                    </div>
+                    <div class="col-md-3 col-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count3"></span>+
+                        </h1>
+                        <p>Served breakfast</p>
+                    </div>
+                    <div class="col-md-3 col-lg-0 mb-md-0 mb-5">
+                        <h1>
+                            <span id="count4"></span>+
+                        </h1>
+                        <p>Five star rating</p>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+
+    <!-- Team Section  -->
+    <!-- <section id="team" class="team_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center section-title mb-5">
+                    <h6>What i can do for you </h6>
+                    <h3>Our Special Staff</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="img10/team/team1.webp" alt class="rounded-3 img-fluid">
+                        <div class="team-info">
+                            <h5>Jason Roy</h5>
+                            <p>Manager</p>
+                            <ul class="social-network">
+                                <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-google-plus-g"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="img10/team/team2.webp" alt class="rounded-3 img-fluid">
+                        <div class="team-info">
+                            <h5>Alex Carry</h5>
+                            <p>Sub-manager</p>
+                            <ul class="social-network">
+                                <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-google-plus-g"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="img10/team/team3.webp" alt class="rounded-3 img-fluid">
+                        <div class="team-info">
+                            <h5>Sofi devine</h5>
+                            <p>Master Chef</p>
+                            <ul class="social-network">
+                                <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-google-plus-g"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-0 rounded-3">
+                        <img src="img10/team/team4.webp" alt class="rounded-3 img-fluid">
+                        <div class="team-info">
+                            <h5>Cam Green</h5>
+                            <p>Burger Specilist</p>
+                            <ul class="social-network">
+                                <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-google-plus-g"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section> -->
+
+    <!-- Gallery Section  -->
+    <!-- <section id="Gallery" class="gallery_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center section-title mb-5">
+                    <h3>Best Pictures Of different Places  </h3>
+                   
+                </div>
+            </div>
+            <div class="row g-0">
+                <div class="col-lg-3 col-md-6 gallery-items">
+                    <img src="" alt="" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                <div class="col-lg-3 col-md-6 gallery-items">
+                    <img src="img10/gallery/2.webp" alt="" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                <div class="col-lg-3 col-md-6 gallery-items">
+                    <img src="img10/gallery/3.webp" alt="" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                <div class="col-lg-3 col-md-6 gallery-items">
+                    <img src="img10/gallery/4.webp" alt="" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                <div class=" col-md-6 gallery-items">
+                    <img src="img10/gallery/5.webp" alt="" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+                <div class=" col-md-6 gallery-items">
+                    <img src="img10/gallery/6.webp" alt="" class="img-fluid w-100">
+                    <div class="gallery-item-content"></div>
+                </div>
+
+            </div>
+        </div>
+    </section> -->
+
+
+
+    <!-- Price Section  -->
+
+    <!-- <section id="Price" class="price_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center section-title mb-5">
+                    <h6>Best Offers Of Our Hotle </h6>
+                    <h3>Our Prices</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 rounded-3 text-center">
+                        <h5 class="text-decoration-underline mb-4">Economics</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>Flight-ticket(2)</p>
+                            </li>
+                            <li>
+                                <p>Music Concert(30% Off)</p>
+                            </li>
+                            <li>
+                                <p>Restaurent (snacks)</p>
+                            </li>
+                            <li>
+                                <p>Fce make (no)</p>
+                            </li>
+                        </ul>
+                        <hr />
+                        <h3>$150 <sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <a href="" class="main-btn">Sign Up</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 rounded-3 text-center">
+                        <h5 class="text-decoration-underline mb-4">Economics</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>Flight-ticket(2)</p>
+                            </li>
+                            <li>
+                                <p>Music Concert(30% Off)</p>
+                            </li>
+                            <li>
+                                <p>Restaurent (snacks)</p>
+                            </li>
+                            <li>
+                                <p>Fce make (no)</p>
+                            </li>
+                        </ul>
+                        <hr />
+                        <h3>$150 <sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <a href="" class="main-btn">Sign Up</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 rounded-3 text-center">
+                        <h5 class="text-decoration-underline mb-4">Economics</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>Flight-ticket(2)</p>
+                            </li>
+                            <li>
+                                <p>Music Concert(30% Off)</p>
+                            </li>
+                            <li>
+                                <p>Restaurent (snacks)</p>
+                            </li>
+                            <li>
+                                <p>Fce make (no)</p>
+                            </li>
+                        </ul>
+                        <hr />
+                        <h3>$150 <sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <a href="" class="main-btn">Sign Up</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 rounded-3 text-center">
+                        <h5 class="text-decoration-underline mb-4">Economics</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <p>Flight-ticket(2)</p>
+                            </li>
+                            <li>
+                                <p>Music Concert(30% Off)</p>
+                            </li>
+                            <li>
+                                <p>Restaurent (snacks)</p>
+                            </li>
+                            <li>
+                                <p>Fce make (no)</p>
+                            </li>
+                        </ul>
+                        <hr />
+                        <h3>$150 <sub class="fs-6 fw-normal">/NIGHT</sub></h3>
+                        <a href="" class="main-btn">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Blog Section  -->
+
+    <!-- <section id="blog" class="Blog_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center section-title mb-5">
+                    <h6>Best Blogs Of Our Hotle </h6>
+                    <h3>Our Blogs</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="img10/blog/blog1.webp" alt="" class="img-fluid">
+                        <div class="Blog-content bg-white p-4">
+                            <h5 class="text-decoration-underline mb-4">Relax Zone</h5>
+                            <h6>By Admin - July - 2023</h6>
+                            <p class="mt-2">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit neque iure animi.
+                            </p>
+                            <a href="" class="main-btn mt-2">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card p-0 border-0 rounded-0">
+                        <img src="img10/blog/blog2.webp" alt="" class="img-fluid">
+                        <div class="Blog-content bg-white p-4">
+                            <h5 class="text-decoration-underline mb-4">Relax Zone</h5>
+                            <h6>By Admin - July - 2023</h6>
+                            <p class="mt-2">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit neque iure animi.
+                            </p>
+                            <a href="" class="main-btn mt-2">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- Footer Section  -->
+    <section id="contact" class="footer_wrapper mt-3 mt-md-0 pb-0">
+        <div class="container pb-3">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6 mb-5 mb-lg-0">
+                    <img src="logo-removebg-preview.png" alt="" class="img-fluid">
+
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Exlore MP tourism </h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./places.html">Places</a></li>
+                        <li><a href="./gallary.html">Gallery</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <li><a href="./hotel.html">Hotel</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="./places.html">Gwalior</a></li>
+                        <li><a href="./places.html">Khujaraho</a></li>
+                        <li><a href="./places.html">Ujjain</a></li>
+                        <li><a href="./places.html">Pachmarhi</a></li>
+                        <li><a href="./places.html">Orhha</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold">NewsLetter</h5>
+                    <div class="form-group mb-4">
+                        <input type="email" class="form-control bg-transparent" placeholder="Enter Your Email Here">
+                        <button type="submit"
+                            class="btn main-btn border-white text-white rounded-2 mt-3">Subscribe</button>
+                    </div>
+                    <h5>Stay Connected</h5>
+                    <ul class="social-network d-flex align-items-center p-0">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li><a href="Youtube.com"><i class="fab fa-youtube"></i></a></li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright-section">
+            <p>Copyright<a href=""> &copy;MpTourism</a> All right reserved</p>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- JS CDN LINK  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"
+        integrity="sha384-fbbOQedDUMZZ5KreZpsbe1LCZPVmfTnH7ois6mU1QK+m14rQ1l2bGBq41eYeM/fS"
+        crossorigin="anonymous"></script>
+
+    <!-- Swiper Js  -->
+
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.0.3/swiper-bundle.min.js"></script> -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <!-- Slick -->
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <!-- OWN JS FILE -->
+    <script src="./index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | About Us</title>
+    <link rel="icon" type="img/png" href="logo-removebg-preview.png">
+
+
+    <!-- Swiper CSS CDN  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.0.3/swiper-bundle.css">
+
+    <!-- BOOTSTRAP CDN (5.3.0) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css ">
+
+    <!-- FONT AWESOME CDN (6.4.0) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <!-- OWN CSS FILES  -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="indexResp.css">
+
+</head>
+<body>
+    <header class="header_wrapper">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="logo-removebg-preview.png" class="img-fluid" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered navbar-toggler"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav menu-navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="places.html">Places</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallary.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="hotel.html">Hotel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </li>
+                        <li class="nav-item mt-3 mt-lg-0">
+                            <a class="main-btn" href="#" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Now</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            
+            <div class="modal-header">
+              <h5 class="modal-title" id="bookingModalLabel">Book Your Trip</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+      
+            <div class="modal-body">
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Destination</label>
+                    <select class="form-select" required>
+                      <option value="">Select Destination</option>
+                      <option>Khajuraho</option>
+                      <option>Bhedaghat</option>
+                      <option>Sanchi</option>
+                      <option>Kanha</option>
+                      <option>Ujjain</option>
+                      <option>Pachmarhi</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Travel Date</label>
+                    <input type="date" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">No. of People</label>
+                    <input type="number" class="form-control" min="1" value="1" required>
+                  </div>
+                </div>
+              </form>
+            </div>
+      
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              <button type="submit" class="btn btn-primary">Submit Booking</button>
+            </div>
+      
+          </div>
+        </div>
+      </div>
+
+    <section class="about-slider">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <div id="carouselExampleFade" class="carousel slide carousel-fade position-relative" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="./img10/amarkantak.jpg" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img10/bhimbetika.jpg" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img10/bhopal.jpg" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img10/bhedaghat.jpg" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img10/bhandhavgarh.jpg" class="d-block w-100" alt="...">
+                            </div>
+                           
+            
+                        </div>
+                        
+            
+            
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <div class="slider-cnt">
+                        <h4>Madhya Pradesh Tourism</h4>
+                        <div class="mb-2" > <i class="fa-solid fa-location-dot"></i> <a href="">India</a></div>
+                       
+                        
+                        <div class="mb-2">  <i class="fa-solid fa-medal"></i> <span> Heritage | Religious</span></div>
+
+                       
+                    </div>
+                    <div class="col-lg mb-2 mb-lg-0  mt-5">
+                        <button type="submit" class="main-btn rounded-2 px-lg-3">View Places of Madhya Pradehs </button>
+                    </div>
+                </div>
+               
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="travel_essential">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-lg-start"> 
+                    <h4 class="mb-4">Madhya Pradesh Travel Essential</h4>
+                </div>
+
+                <div class="row">
+                    <div class="col-12">
+                        <div class="travel_cnt text-center">
+                            <div class="row">
+                            <div class="col-lg-4 col-sm-12 mt-3"><h5 >Major Airports :</h5> <a href="" class="mb-2">Bhopal,</a>   <a href="" class="mb-2">Jabalpur,</a> <a href="" class="mb-2">Indore,</a>
+                            </div>
+                            <div class="col-lg-4 col-sm-12 mt-3"><h5>Ideal Duration:</h5> <p href="">4 - 12 days</p>
+                            </div>
+                            <div class="col-lg-4 col-sm-12 mt-3"><h5>Best Time:</h5> <p href="">October to March</p>
+                            </div>
+                        </div>
+                            </div>
+
+                            
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="aboutus_wapper">
+     <div class="container">
+        <div class="row">
+            <div class="col-sm-12 text-center mb-5"> 
+                    <h3 class="text-black section-title">Know About Madhya Pradesh</h3>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="about_cnt">
+                    
+                <h3>Know More Madhya Pradesh </h3>
+                <i>"The Heart Of Incredible India" </i>
+                <h4 class="mt-2">Madhya Pradesh, India</h4>
+
+                <p>Madhya Pradesh got its name because of its geographical position, being located in the centre of India. However, it's tagline 'The Heart of Incredible India' has more to do with the fact that it houses facets of the whole of India into this state. From the historical monuments to modern amenities, culture, food and people- this state gives a taste of entire India packed within its geographical boundaries.</p>
+               
+                <p>Madhya Pradesh is one of the few states that is surrounded by other states on all its sides. It lies in the plain regions of the country and occupies one of the oldest parts of the Indian Subcontinent which was once the land of the Gonds called the Gondwana. Every twelve years the grand fair of Kumbh Mela is organised here. Madhya Pradesh has some spectacular historical places in its region, of which a temple made of glass in Indore is quite famous. Ujjain, a sacred city for the Hindus, is a renowned place in the world as it is one of 12 Jyotirlingas in India. Madhya Pradesh is particularly famous for its Khajuraho temples which exhibit the erotic sculptures depicting the ancient India Kama Sutra text. The great Sanchi Stupa constructed during King Ashoka's reign is situated here in Bhopal. The Bandhavgarh National Park which houses the Barasingha and the Tigers reserve is also located here.</p>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <section id="FAQs" class="faq_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center "> 
+                        <h3 class="text-black section-title">Frequently asked questions</h3>
+                </div>
+          </div>
+      
+          <div class="row align-items-center">
+            <div class="col-sm-12 col-lg-8 mb-5 mb-lg-0">
+              <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        1.What are the major festivals celebrated in Madhya Pradesh? 
+                    </button>
+                  </h2>
+                  <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample" style="">
+                    <div class="accordion-body">
+                        Many vibrant festivals take place in Madhya Pradesh that showcases its rich culture and history. Some of them are Lokrang Festival- Held in Bhopal in January, this is a cultural festival which portrays the folk dance and music. You can also see the fantastic handicrafts made by the tribal communities. Khajuraho Festival- A one-week-long celebration, it is a demonstration of all the Indian dance forms like Kathak, Bharathanatyam, Odissi, Kuchipudi, Manipuri and Kathakali. They are performed opposite the Chitragupta and Vishwanatha Temple. It is held in February to pay tribute to the creators of this temple and to celebrate the dancing spirit of India. Bhagoria Haat- It is the colourful festival of the Bhils and the Bhilalas. This is a fascinating and unique festival. Held in March, it is a celebration of young girls and boys where they elope after choosing their partners and are later on accepted as husband and wife by the society through prearranged customs. According to the tradition, the boy applies gulal, red powder, on the face of the girl whom he chooses as his wife. Ujjain Kumbh Mela- Thousands of devotees attend this mela. The activities during the mela include bathing in rivers, mass feeding of the people and debate about mythology. Other festivals of India like Holi, Deepawali and Dusshera are also celebrated with great pomp.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                      2. What is the traditional dress of Madhya Pradesh? 
+                    </button>
+                  </h2>
+                  <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample" style="">
+                    <div class="accordion-body">
+                        .Men are seen wearing a Dhoti and Safa or Turban. Mirzai and Bandi are either black or white traditional jackets for men. They are in a black or white coat. Women mostly wear the most common conventional dress- Lehenga and Choli, with Odhni to cover their head or shoulders. Bandhani dresses are also famous in Ujjain, Indore and Maundsar. The tribal folk mostly wear silver jewellery.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        3. What are the best adventure activities to do in Madhya Pradesh? 
+                        
+                    </button>
+                  </h2>
+                  <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Madhya Pradesh is filled with many places that offer thrilling adventures. River Rafting in the wild and turbulent waters can be best experienced on Betwa River. The 3 hours river rafting expedition will take one to the Orchha Wildlife Sanctuary to the Kanchan Ghat. Kanha National Park, the largest national park offers an exciting wildlife safari. Since MP is bestowed with a myriad of landscapes and historical architecture, trekking is always fun here. Best treks in Madhya Pradesh are Kanha Trek, Pachmarhi Trek and Amarkantak Trek. For rock climbers, Lanjee Giri in Panchmarhi serves as the perfect places
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                       4. What are the popular handicrafts of Madhya Pradesh? 
+                        
+                    </button>
+                  </h2>
+                  <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        The state is well known for its handicrafts and different art forms. Some of them are- Bamboo and Cane work- It is used for producing various utility articles like baskets, fishing traps and agricultural implements. The community manufacturing and selling these handcrafted items in weekly bazaars are called as Basod or Basor. Carpets- Gwalior is known for carpet weaving since the period of the Mughal empire. Vibrant woollen rugs with floral prints should be added to your shopping list. Durries- They are mainly manufactured in Sironj, Jabalpur, Jhabua, Raigarh and Shahdol by rural women using the Punja technique. The prints give your house a very refreshing look. Folk Paintings- Rural women from home-made colours make these. They depict the local festivals of the state. Jute Works- Various items from Jute such as baskets, hanging lamps, flower vases, hammocks, swings, purses etc. are made. These items are widely available throughout the state.
+      
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingFive">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                      5.How are the local people of Madhya Pradesh? 
+                    </button>
+                  </h2>
+                  <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Most of the people in Madhya Pradesh lead a relaxed, slow-paced life. Different tribal communities mostly inhabit it. Apart from them, the population mainly comprises of people belonging to the religions of Hinduism, Islam, Jainism and Zoroastrianism. Among them, Hindus form the majority. The most popular tribal groups residing in the state are Baigas, Bhilals, Bhils, Gonds, Halba, Kamaras, Kols, Korkens, Murias, Oraons and Sahariya. Some of these tribes have even moved towards the city and are nowadays, found to be working as labourers in factories or as shopkeepers or street hawkers. The caring, warm and welcoming nature of these people of Madhya Pradesh makes them stand unique from others.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingsix">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsesix" aria-expanded="false" aria-controls="collapsesix">
+                       6. What is the history of Madhya Pradesh? 
+                        
+                      </button>
+                    </h2>
+                    <div id="collapsesix" class="accordion-collapse collapse" aria-labelledby="headingsix" data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        Many great empires of India have ruled the state of Madhya Pradesh. Dynasties like that of Sungas, Andhras, Satavahanas, Ksaptrapas, Nagas and the Guptas ruled over this place. It was also governed by the Mughals and later by the Britishers. In the earlier times, the influence of religions like Hinduism, Buddhism, Jainism and Islam are still evident in the historical places here.
+                        
+                        After the British took over the state, it was declared as the central province. After Independence, under the provision of the State Reorganisation Act of 1956, Madhya Pradesh was given the status of a proper state on 1st November 1956. Chattisgarh was carved out as a new state in November 2000 to fulfil a demand that was long due.
+                      </div>
+                    </div>
+                  </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-lg-4">
+              <img src="./index7/img7/faq.png" alt="" class="img-fluid">
+            </div>
+          </div>
+      
+        </div>
+      
+ 
+      </section>
+
+      <section id="contact" class="footer_wrapper mt-3 mt-md-0 pb-0">
+        <div class="container pb-3">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6 mb-5 mb-lg-0">
+                   <img src="logo-removebg-preview.png" alt="" class="img-fluid">
+                  
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Exlore MP tourism </h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./places.html">Places</a></li>
+                        <li><a href="./gallary.html">Gallery</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <li><a href="./hotel.html">Hotel</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="./places.html">Gwalior</a></li>
+                        <li><a href="./places.html">Khujaraho</a></li>
+                        <li><a href="./places.html">Ujjain</a></li>
+                        <li><a href="./places.html">Pachmarhi</a></li>
+                        <li><a href="./places.html">Orhha</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold">NewsLetter</h5>
+                    <div class="form-group mb-4">
+                        <input type="email" class="form-control bg-transparent" placeholder="Enter Your Email Here">
+                        <button type="submit"
+                            class="btn main-btn border-white text-white rounded-2 mt-3">Subscribe</button>
+                    </div>
+                    <h5>Stay Connected</h5>
+                    <ul class="social-network d-flex align-items-center p-0">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li><a href="Youtube.com"><i class="fab fa-youtube"></i></a></li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright-section">
+            <p>Copyright<a href=""> &copy;MpTourism</a> All right reserved</p>
+        </div>
+    </section>
+
+
+
+
+
+
+    
+
+    <!-- JS CDN LINK  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"
+        integrity="sha384-fbbOQedDUMZZ5KreZpsbe1LCZPVmfTnH7ois6mU1QK+m14rQ1l2bGBq41eYeM/fS"
+        crossorigin="anonymous"></script>
+
+    <!-- Swiper Js  -->
+
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.0.3/swiper-bundle.min.js"></script> -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <!-- Slick -->
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <!-- OWN JS FILE -->
+    <script src="./index.js"></script>
+</body>
+</html>

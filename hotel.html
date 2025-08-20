@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | About Us</title>
+    <link rel="icon" type="img/png" href="logo-removebg-preview.png">
+
+
+    <!-- Swiper CSS CDN  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.0.3/swiper-bundle.css">
+
+    <!-- BOOTSTRAP CDN (5.3.0) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css ">
+
+    <!-- FONT AWESOME CDN (6.4.0) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <!-- OWN CSS FILES  -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="indexResp.css">
+
+</head>
+
+<style>
+    .hotel-card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      background: #fff;
+    }
+    .hotel-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .hotel-img {
+      height: 180px;
+      width: 100%;
+      object-fit: cover;
+    }
+    .rating {
+      font-size: 0.9rem;
+      font-weight: bold;
+      padding: 3px 8px;
+      border-radius: 5px;
+      color: #fff;
+    }
+    .rating.green { background-color: #28a745; }
+    .rating.orange { background-color: #ff9800; }
+  </style>
+<body>
+    <header class="header_wrapper">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="logo-removebg-preview.png" class="img-fluid" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered navbar-toggler"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav menu-navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="places.html">Places</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallary.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="hotel.html">Hotel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </li>
+                        <li class="nav-item mt-3 mt-lg-0">
+                            <a class="main-btn" href="#" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Now</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            
+            <div class="modal-header">
+              <h5 class="modal-title" id="bookingModalLabel">Book Your Trip</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+      
+            <div class="modal-body">
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Destination</label>
+                    <select class="form-select" required>
+                      <option value="">Select Destination</option>
+                      <option>Khajuraho</option>
+                      <option>Bhedaghat</option>
+                      <option>Sanchi</option>
+                      <option>Kanha</option>
+                      <option>Ujjain</option>
+                      <option>Pachmarhi</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Travel Date</label>
+                    <input type="date" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">No. of People</label>
+                    <input type="number" class="form-control" min="1" value="1" required>
+                  </div>
+                </div>
+              </form>
+            </div>
+      
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              <button type="submit" class="btn btn-primary">Submit Booking</button>
+            </div>
+      
+          </div>
+        </div>
+      </div>
+
+<section class="hotel_wrapper">
+    <div class="container py-5">
+        <h2 class="text-center mb-4">Hotels in Madhya Pradesh</h2>
+      
+        <!-- Tabs -->
+        <ul class="nav nav-tabs justify-content-center" id="hotelTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="gwalior-tab" data-bs-toggle="tab" data-bs-target="#gwalior" type="button" role="tab">Gwalior</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="ujjain-tab" data-bs-toggle="tab" data-bs-target="#ujjain" type="button" role="tab">Ujjain</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="khajuraho-tab" data-bs-toggle="tab" data-bs-target="#khajuraho" type="button" role="tab">Khajuraho</button>
+            </li>
+          </ul>
+      
+        <!-- Tab Content -->
+        <div class="tab-content" id="hotelTabsContent">
+      
+          <!-- Gwalior Hotels -->
+          <div class="tab-pane fade show active" id="gwalior" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/gwlhotle3.jpg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Hotle Raddison Gwalior</h5>
+                    <p><i class="bi bi-geo-alt"></i> 3.1 km from Gwalior Junction</p>
+                    <span class="rating green">9.5</span>
+                    <h6 class="text-danger mt-2">₹2,626 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/gwlhotle1.jpg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Neemrana’s Deo Bagh</h5>
+                    <p><i class="bi bi-geo-alt"></i> Near Gwalior Fort</p>
+                    <span class="rating green">8.9</span>
+                    <h6 class="text-danger mt-2">₹8,000 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/gwlhotle2.jpg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Hotel  Vinayak Gwalior </h5>
+                    <p><i class="bi bi-geo-alt"></i> 2.5 km from Railway Station</p>
+                    <span class="rating orange">7.8</span>
+                    <h6 class="text-danger mt-2">₹4,500 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Ujjain Hotels -->
+          <div class="tab-pane fade" id="ujjain" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/ujjainhotle1.jpeg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Hotel Anjushree</h5>
+                    <p><i class="bi bi-geo-alt"></i> Near Mahakaleshwar Temple</p>
+                    <span class="rating green">9.0</span>
+                    <h6 class="text-danger mt-2">₹5,200 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/ujjainhotle2.jpeg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Hotel Atharva</h5>
+                    <p><i class="bi bi-geo-alt"></i> 1 km from Mahakaleshwar</p>
+                    <span class="rating green">8.4</span>
+                    <h6 class="text-danger mt-2">₹3,800 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/ujjainhotle3.jpeg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Hotel Imperial</h5>
+                    <p><i class="bi bi-geo-alt"></i> Ujjain City Center</p>
+                    <span class="rating orange">7.5</span>
+                    <h6 class="text-danger mt-2">₹2,900 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Khajuraho Hotels -->
+          <div class="tab-pane fade" id="khajuraho" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/khujhotel1.jpeg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Hotel Isabel Palace</h5>
+                    <p><i class="bi bi-geo-alt"></i> Near Western Group of Temples</p>
+                    <span class="rating green">8.6</span>
+                    <h6 class="text-danger mt-2">₹3,200 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="hotel-card">
+                  <img src="img10/khujhotel2.jpeg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>Radisson Jass Hotel</h5>
+                    <p><i class="bi bi-geo-alt"></i> Khajuraho City</p>
+                    <span class="rating green">9.1</span>
+                    <h6 class="text-danger mt-2">₹7,500 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="hotel-card">
+                    <img src="img10/khujhotel3.jpeg" class="hotel-img" alt="">
+                  <div class="p-3">
+                    <h5>The Lalit Temple View</h5>
+                    <p><i class="bi bi-geo-alt"></i> Overlooking Temples</p>
+                    <span class="rating green">9.3</span>
+                    <h6 class="text-danger mt-2">₹10,200 onwards</h6>
+                    <a href="#" class="btn btn-sm btn-danger mt-2">View Deal</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      
+        </div>
+      </div>
+</section>
+
+
+
+
+
+
+      <section id="contact" class="footer_wrapper mt-3 mt-md-0 pb-0">
+        <div class="container pb-3">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6 mb-5 mb-lg-0">
+                   <img src="logo-removebg-preview.png" alt="" class="img-fluid">
+                  
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Exlore MP tourism </h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./places.html">Places</a></li>
+                        <li><a href="./gallary.html">Gallery</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <li><a href="./hotel.html">Hotel</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="link-widget p-0">
+                        <li><a href="./places.html">Gwalior</a></li>
+                        <li><a href="./places.html">Khujaraho</a></li>
+                        <li><a href="./places.html">Ujjain</a></li>
+                        <li><a href="./places.html">Pachmarhi</a></li>
+                        <li><a href="./places.html">Orhha</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold">NewsLetter</h5>
+                    <div class="form-group mb-4">
+                        <input type="email" class="form-control bg-transparent" placeholder="Enter Your Email Here">
+                        <button type="submit"
+                            class="btn main-btn border-white text-white rounded-2 mt-3">Subscribe</button>
+                    </div>
+                    <h5>Stay Connected</h5>
+                    <ul class="social-network d-flex align-items-center p-0">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li><a href="Youtube.com"><i class="fab fa-youtube"></i></a></li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright-section">
+            <p>Copyright<a href=""> &copy;MpTourism</a> All right reserved</p>
+        </div>
+    </section>
+
+    
+
+    <!-- JS CDN LINK  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"
+        integrity="sha384-fbbOQedDUMZZ5KreZpsbe1LCZPVmfTnH7ois6mU1QK+m14rQ1l2bGBq41eYeM/fS"
+        crossorigin="anonymous"></script>
+
+    <!-- Swiper Js  -->
+
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.0.3/swiper-bundle.min.js"></script> -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <!-- Slick -->
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <!-- OWN JS FILE -->
+    <script src="./index.js"></script>
+</body>
+</html>
